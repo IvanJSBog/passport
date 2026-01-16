@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "declaration": true,
+    "outDir": "./dist"
+  },
+  "include": ["lib/**/*"],
+  "exclude": [
+    "../common/node_modules", "dist", "test"]
+}
